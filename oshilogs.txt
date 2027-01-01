@@ -12,43 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Alsya =====
-[1]Alsya       |08:52:17 | 31-12-2026| login OK @alsyasalsa | score=5230 rank=705
-[1]Alsya       |08:52:17 | 31-12-2026| serverTime=2026-12-31T08:52:16.000Z local=2026-12-31T08:52:17.137Z
+[1]Alsya       |09:08:43 | 01-01-2027| login OK @alsyasalsa | score=5290 rank=679
+[1]Alsya       |09:08:43 | 01-01-2027| serverTime=2027-01-01T09:08:43.000Z local=2027-01-01T09:08:43.458Z
 --> [1]Alsya menjalankan: Claim Daily
-[1]Alsya       |08:52:19 | 31-12-2026| daily: OK +10 poin score=5240
---> [1]Alsya menjalankan: Auto All Tasks (5 pending)
-[1]Alsya       |08:52:20 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/alsyasalsa/status/2138558539238776264
-[1]Alsya       |08:52:20 | 31-12-2026| delay 10s...
-[1]Alsya       |08:52:32 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/alsyasalsa/status/2138558621223859835
-[1]Alsya       |08:52:32 | 31-12-2026| delay 10s...
-[1]Alsya       |08:52:44 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/alsyasalsa/status/2138558622420440512
-[1]Alsya       |08:52:44 | 31-12-2026| delay 10s...
-[1]Alsya       |08:52:56 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/alsyasalsa/status/2138558440813978237
-[1]Alsya       |08:52:56 | 31-12-2026| delay 10s...
-[1]Alsya       |08:53:07 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/alsyasalsa/status/2138558501643875833
-[1]Alsya       |08:53:07 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Alsya       |08:53:08 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/alsyasalsa/status/2138558712976093591
+[1]Alsya       |09:08:44 | 01-01-2027| daily: OK +10 poin score=5300
+--> [1]Alsya menjalankan: Auto All Tasks (3 pending)
+[1]Alsya       |09:08:46 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/alsyasalsa/status/2138925018702058126
+[1]Alsya       |09:08:46 | 01-01-2027| delay 10s...
+[1]Alsya       |09:08:57 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/alsyasalsa/status/2138925104816543474
+[1]Alsya       |09:08:57 | 01-01-2027| delay 10s...
+[1]Alsya       |09:09:08 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/alsyasalsa/status/2138925219009139104
+[1]Alsya       |09:09:08 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Alsya       |09:09:09 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/alsyasalsa/status/2138925207948470208
 --> [1]Alsya menjalankan: Watch Anime
-[1]Alsya       |08:53:09 | 31-12-2026| watch: semua video sudah completed
+[1]Alsya       |09:09:10 | 01-01-2027| watch: semua video sudah completed
 --> [1]Alsya menjalankan: Read Article
-[1]Alsya       |08:53:10 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Alsya       |08:53:11 | 31-12-2026| mint eligibility: {"userId":"1711177405291982848","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Alsya       |08:53:11 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Alsya       |09:09:11 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Alsya       |09:09:12 | 01-01-2027| mint eligibility: {"userId":"1711177405291982848","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Alsya       |09:09:12 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Alsya menjalankan: Quiz Anime
 --> [1]Alsya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Alsya       |08:53:12 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Alsya       |08:53:13 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Alsya       |08:53:13 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Alsya       |08:53:13 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Alsya       |09:09:13 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Alsya       |09:09:13 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Alsya       |09:09:13 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Alsya       |09:09:13 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Alsya menjalankan: Claim Missions
-[1]Alsya       |08:53:13 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Alsya       |08:53:13 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Alsya       |08:53:13 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Alsya       |09:09:14 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Alsya       |09:09:14 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Alsya       |09:09:14 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Alsya menjalankan: Check Eligibility
 
 --- eligibility [1]Alsya ---
-  @alsyasalsa | score=5230 rank=705
-  tasks    [##########----------] 5/10
+  @alsyasalsa | score=5290 rank=679
+  tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Alsya menjalankan: Read Manga
-[1]Alsya       |08:53:16 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Alsya       |09:09:16 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Alsya menjalankan: Get Gift
-[1]Alsya       |08:53:18 | 31-12-2026| gift: 3/12 belum diterima
-[1]Alsya       |08:53:19 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Alsya       |08:53:21 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Alsya       |08:53:24 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alsya       |09:09:18 | 01-01-2027| gift: 3/12 belum diterima
+[1]Alsya       |09:09:18 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alsya       |09:09:21 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Alsya       |09:09:23 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Alsya menjalankan: Setup Profile
-[1]Alsya       |08:53:26 | 31-12-2026| profile: bio="https://x.com/alsyasalsa" fav=oshi rewardAt=1791685772
-[1]Alsya       |08:53:26 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Alsya       |09:09:26 | 01-01-2027| profile: bio="https://x.com/alsyasalsa" fav=oshi rewardAt=1791685772
+[1]Alsya       |09:09:26 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Alsya menjalankan: Bind Wallet
-[1]Alsya       |08:53:27 | 31-12-2026| wallet: sudah terikat CUou6WsUoA... (solana)
+[1]Alsya       |09:09:26 | 01-01-2027| wallet: sudah terikat CUou6WsUoA... (solana)
 
 == RINGKASAN ==
-- Alsya: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Alsya: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
